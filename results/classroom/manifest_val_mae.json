@@ -1,0 +1,70 @@
+{
+  "timestamp": "2026-04-06T03:20:52.937984",
+  "phase": "paper_compare_701515",
+  "dataset_mode": "classroom",
+  "file_whitelist": [
+    "los.xlsx",
+    "nlos_static.xlsx",
+    "nlos_dynamic.xlsx"
+  ],
+  "profile": "base",
+  "models": [
+    "Proposed_V2_NoAttention",
+    "LSTM",
+    "FC-SVM",
+    "EKF",
+    "LS",
+    "WLS",
+    "LMKF",
+    "PF",
+    "BO-FDT",
+    "CNN-MLP",
+    "FCN-Att",
+    "F-BERT",
+    "DNN-EKF",
+    "Att-LSTM"
+  ],
+  "model_group": "paper_full",
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "output_root": "C:\\Users\\aarowin\\Desktop\\project\\new_bench_03\\3_output\\runs\\final_classroom_valmae",
+  "raw_csv": "C:\\Users\\aarowin\\Desktop\\project\\new_bench_03\\3_output\\runs\\final_classroom_valmae\\paper_compare_metrics.csv",
+  "summary_by_model_csv": "C:\\Users\\aarowin\\Desktop\\project\\new_bench_03\\3_output\\runs\\final_classroom_valmae\\paper_compare_summary.csv",
+  "cache_name": "dataset_cache_classroom_lineage_602020_compare",
+  "train_ratio": 0.6,
+  "val_ratio": 0.2,
+  "batch_size": 96,
+  "epochs": 200,
+  "lr": 0.0008,
+  "weight_decay": 0.0002,
+  "patience": 45,
+  "min_epochs": 60,
+  "cls_weight": 2.5,
+  "conf_weight": 0.7,
+  "pos_weight": 3.0,
+  "nlos_boost": 0.5,
+  "selection_metric": "val_mae",
+  "progress_style": "sakura",
+  "bundle_metadata": {
+    "train_size": 21541,
+    "val_size": 7187,
+    "test_size": 7211,
+    "input_dim": 20,
+    "anchors": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "train_ratio": 0.6,
+    "val_ratio": 0.2,
+    "filter_type": "combo",
+    "dataset_mode": "classroom"
+  },
+  "best_model_by_mae": "Proposed_V2_NoAttention"
+}

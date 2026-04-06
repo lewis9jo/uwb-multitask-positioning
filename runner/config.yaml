@@ -1,0 +1,69 @@
+models:
+  - LS
+  - WLS
+  - EKF
+  - LMKF
+  - PF
+  - FC-SVM
+  - BO-FDT
+  - LSTM
+  - CNN-MLP
+  - FCN-Att
+  - F-BERT
+  - DNN-EKF
+  - Att-LSTM
+  - Proposed
+  - Proposed_V2
+seeds: [42, 43, 44, 45, 46]
+metrics: [MAE, RMSE, CEP95, Accuracy, F1Macro]
+phase: phase1_apple
+dataset_mode: combined
+phases:
+  phase1_apple:
+    description: Apple-to-Apple 20D comparison
+    models:
+      - LS
+      - WLS
+      - EKF
+      - LMKF
+      - PF
+      - FC-SVM
+      - BO-FDT
+      - LSTM
+      - CNN-MLP
+      - FCN-Att
+      - F-BERT
+      - DNN-EKF
+      - Att-LSTM
+      - Proposed
+      - Proposed_V2
+    default_profile: base
+  phase3_ablation:
+    description: Proposed-model ablation suite
+    models:
+      - Proposed
+      - Proposed_V2
+      - Proposed_NoAttention
+      - Proposed_NoMultitask
+      - Proposed_NoSNR
+      - Proposed_8D
+      - Proposed_V2_NoAttention
+      - Proposed_V2_NoMultitask
+      - Proposed_V2_NoSNR
+      - Proposed_V2_8D
+    default_profile: base
+    model_inputs:
+      Proposed_NoSNR: base_no_snr
+      Proposed_8D: base_8d
+      Proposed_V2_NoSNR: base_no_snr
+      Proposed_V2_8D: base_8d
+model_inputs:
+  default: base
+  Proposed: base
+  Proposed_V2: base
+  Proposed_NoSNR: base_no_snr
+  Proposed_8D: base_8d
+  Proposed_V2_NoSNR: base_no_snr
+  Proposed_V2_8D: base_8d
+log_dir: new_bench_03/logs
+results_file: new_bench_03/3_output/results/experiment_metrics.csv
